@@ -27,7 +27,7 @@ I am a 5th-semester Information Systems student at Universitas Internasional Sem
       
 ## 🔭 What I'm Currently Working On 
 
-- **UNESCO Collaborative Research:** Currently in the **Data Acquisition & Methodology Phase** for Spatial-Temporal Rainfall Forecasting. Focus: Processing ERA5 & BNUSM satellite datasets.
+- **Collaborative Research:** Currently in the **Data Acquisition & Methodology Phase** for Spatial-Temporal Rainfall Forecasting. Focus: Processing ERA5 & BNUSM satellite datasets.
 - **UISI Web Redesign:** Serving as a Frontend Programmer to modernize the official university website, focusing on UI/UX enhancement and responsive implementation.
 - **AI Personal Assistant:** Building a multi-persona AI assistant for hiking preparation and risk mitigation (collaborative research).
 - **Process Business Optimization:** Utilizing Heuristics and AI to improve the quality of BPMN business process visualizations.
