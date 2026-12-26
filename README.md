@@ -16,7 +16,7 @@
 
 ## 🚀 About Me 
 
-I am a 5th-semester Information Systems student at Universitas Internasional Semen Indonesia (UISI) with a GPA of 4.00/4.00. As a dedicated Research Assistant, I bridge the gap between data-driven insights and functional web applications.
+I am a 7th-semester Information Systems student at Universitas Internasional Semen Indonesia (UISI) with a GPA of 3.98/4.00. As a dedicated Research Assistant, I bridge the gap between data-driven insights and functional web applications.
 
 - 🌍 **Currently Working On:** Collaborative Research (funded by **UNESCO**) for Spatial-Temporal Rainfall Forecasting using Machine Learning.
 - 🎓 **Academic Excellence:** Teaching Assistant for Database Systems, Statistics, and Discrete Mathematics.
